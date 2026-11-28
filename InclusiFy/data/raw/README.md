@@ -1,0 +1,1 @@
+﻿This folder is intentionally empty. Place anonymised Global Findex microdata here as `findex.csv` or `findex.dta`, plus sourced country indicators as `country_indicators.csv`. See the project README for exact schema, codebook aliases, and exclusions. No sample data is fabricated or bundled.

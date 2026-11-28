@@ -1,0 +1,24 @@
+{
+  "numeric": [
+    "is_female",
+    "age",
+    "educ",
+    "inc_q",
+    "is_rural",
+    "in_workforce",
+    "internet_use"
+  ],
+  "categorical": [
+    "economy"
+  ],
+  "countries": [
+    "Ethiopia",
+    "Ghana",
+    "Kenya",
+    "Nigeria",
+    "Senegal",
+    "South Africa",
+    "Tanzania",
+    "Uganda"
+  ]
+}
