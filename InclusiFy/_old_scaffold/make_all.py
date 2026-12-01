@@ -1,4 +1,4 @@
-from config import DEFAULT_THRESHOLD
+from InclusiFy.old_scalfold.config import DEFAULT_THRESHOLD
 from src.data_prep import DataSetupError, prepare_data, load_country_indicators
 from src.train import train_model
 from src.segments import build_segments

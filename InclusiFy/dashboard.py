@@ -6,7 +6,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-st.set_page_config(page_title="Green Inclusion Finder", layout="wide")
+st.set_page_config(page_title="InclusiFy", layout="wide")
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "InclusiFy" if (HERE / "InclusiFy").exists() else HERE
 OUT, MODELS = PROJECT / "outputs", PROJECT / "models"
@@ -45,7 +45,7 @@ def mm(s):
     return (s - s.min()) / (s.max() - s.min()) if s.max() > s.min() else s * 0
 
 
-st.title("Green Inclusion Finder")
+st.title("InclusiFy")
 st.caption("Who is ready for formal finance, where to expand first, and where green financial products matter most. "
            "Data: Global Findex 2024 (8 African economies) + World Bank WDI / IMF Financial Access Survey indicators.")
 

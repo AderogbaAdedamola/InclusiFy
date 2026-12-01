@@ -4,7 +4,7 @@ import pandas as pd
 COUNTRIES = ["Nigeria", "Kenya", "Ghana", "South Africa",
              "Ethiopia", "Tanzania", "Uganda", "Senegal"]
 
-df = pd.read_csv("Inclusify/data/raw/findex.csv", low_memory=False)
+df = pd.read_csv("data/raw/findex.csv", low_memory=False)
 df = df[df["economy"].isin(COUNTRIES)].copy()
 print("Rows after filtering countries:", len(df))
 
@@ -34,8 +34,8 @@ print("Account rate where is_rural=1: ", rate(df[df.is_rural == 1]),  "| is_rura
 print("\nAccount rate by income quintile:\n", df.groupby("inc_q").apply(rate).to_string())
 print("\nAccount rate by country:\n", df.groupby("economy").apply(rate).to_string())
 
-os.makedirs("Inclusify/data/processed", exist_ok=True)
+os.makedirs("data/processed", exist_ok=True)
 out = df[["economy", "wgt", "account", "is_female", "age", "educ", "inc_q",
           "is_rural", "in_workforce", "internet_use", "saved", "borrowed", "pay_utilities"]]
-out.to_csv("Inclusify/data/processed/model_table.csv", index=False)
-print("\nSaved Inclusify/data/processed/model_table.csv", out.shape)
+out.to_csv("data/processed/model_table.csv", index=False)
+print("\nSaved data/processed/model_table.csv", out.shape)

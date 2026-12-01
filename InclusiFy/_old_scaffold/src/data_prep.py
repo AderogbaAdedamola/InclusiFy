@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 
-from config import COLUMN_ALIASES, COUNTRIES, INDICATOR_COLUMNS, PROCESSED_DIR, RAW_DIR, TARGET_LEAKAGE_FIELDS
+from InclusiFy.old_scalfold.config import COLUMN_ALIASES, COUNTRIES, INDICATOR_COLUMNS, PROCESSED_DIR, RAW_DIR, TARGET_LEAKAGE_FIELDS
 
 class DataSetupError(RuntimeError):
     """Actionable error for missing or incompatible input data."""

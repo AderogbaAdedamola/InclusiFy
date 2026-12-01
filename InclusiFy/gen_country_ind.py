@@ -29,7 +29,7 @@ for col, code in INDICATORS.items():
             rows[iso][col] = item["value"]
             rows[iso][f"{col}_year"] = item["date"]
 
-os.makedirs("Inclusify/data/raw", exist_ok=True)
+os.makedirs("data/raw", exist_ok=True)
 df = pd.DataFrame(rows.values())
-df.to_csv("Inclusify/data/raw/country_indicators.csv", index=False)
+df.to_csv("data/raw/country_indicators.csv", index=False)
 print(df.T.to_string())

@@ -1,6 +1,6 @@
 import streamlit as st
 import plotly.express as px
-from config import PRIORITY_WEIGHTS
+from InclusiFy.old_scalfold.config import PRIORITY_WEIGHTS
 from src.priority import score_countries
 from src.ui import apply_style, cached_csv, cached_indicators, page_header, require_ready, sidebar_country_filter
 

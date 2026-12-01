@@ -2,7 +2,7 @@ import pandas as pd
 from sklearn.base import clone
 from sklearn.metrics import brier_score_loss
 from sklearn.model_selection import train_test_split
-from config import DEFAULT_THRESHOLD, OUTPUT_DIR
+from InclusiFy.old_scalfold.config import DEFAULT_THRESHOLD, OUTPUT_DIR
 from src.train import FEATURES, model_features
 
 

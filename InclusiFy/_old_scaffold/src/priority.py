@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-from config import PRIORITY_WEIGHTS, OUTPUT_DIR
+from InclusiFy.old_scalfold.config import PRIORITY_WEIGHTS, OUTPUT_DIR
 from src.data_prep import load_country_indicators
 
 

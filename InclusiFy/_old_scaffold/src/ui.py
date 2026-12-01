@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import pandas as pd
 import streamlit as st
-from config import COUNTRIES, MODEL_DIR, OUTPUT_DIR, PROCESSED_DIR
+from InclusiFy.old_scalfold.config import COUNTRIES, MODEL_DIR, OUTPUT_DIR, PROCESSED_DIR
 from src.data_prep import DataSetupError, load_country_indicators, load_findex, missing_input_files
 
 

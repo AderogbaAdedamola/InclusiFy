@@ -16,7 +16,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.ensemble import HistGradientBoostingClassifier
 
-from config import DEFAULT_THRESHOLD, MODEL_DIR, OUTPUT_DIR, RANDOM_STATE, TEST_SIZE
+from InclusiFy.old_scalfold.config import DEFAULT_THRESHOLD, MODEL_DIR, OUTPUT_DIR, RANDOM_STATE, TEST_SIZE
 from src.data_prep import DataSetupError, load_findex
 
 NUMERIC_FEATURES = ["age"]

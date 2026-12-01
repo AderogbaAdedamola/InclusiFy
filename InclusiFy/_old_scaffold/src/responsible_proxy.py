@@ -1,5 +1,5 @@
 import pandas as pd
-from config import OUTPUT_DIR
+from InclusiFy.old_scalfold.config import OUTPUT_DIR
 from src.data_prep import load_findex
 
 PROXY_FIELDS = {

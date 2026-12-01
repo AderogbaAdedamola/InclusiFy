@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv("Inclusify/data/raw/findex.csv", low_memory=False)  # use the same path as test_script.py
+df = pd.read_csv("data/raw/findex.csv", low_memory=False)  # use the same path as test_script.py
 
 print("YEARS:", df["year"].unique())
 

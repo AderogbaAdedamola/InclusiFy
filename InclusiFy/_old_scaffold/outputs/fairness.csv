@@ -1,0 +1,5 @@
+group,n,actual_account_rate,avg_predicted,TPR,FPR
+female,4179,0.73,0.731,0.901,0.516
+male,3822,0.824,0.823,0.955,0.675
+rural,5223,0.73,0.731,0.9,0.527
+urban,2778,0.859,0.858,0.974,0.749
